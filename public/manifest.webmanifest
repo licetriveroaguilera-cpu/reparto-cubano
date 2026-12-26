@@ -1,0 +1,18 @@
+{
+  "name": "El Reparto 3D",
+  "short_name": "El Reparto",
+  "description": "Roleplay 2.5D low-poly y supervivencia económica ambientado en Cuba.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#1e1b18",
+  "theme_color": "#e5ab47",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

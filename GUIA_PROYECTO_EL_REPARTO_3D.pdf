@@ -1,0 +1,403 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 6 >>
+endobj
+4 0 obj
+<< /Length 4795 >>
+stream
+0.13 0.24 0.26 rg 0 778 612 14 re f
+0.89 0.67 0.28 rg 0 774 612 4 re f
+0.13 0.22 0.25 rg 48 670 516 88 re f
+0.89 0.67 0.28 rg 48 666 516 4 re f
+0.98 0.94 0.87 rg BT /F2 24.0 Tf 66.0 724.0 Td (EL REPARTO 3D) Tj ET
+0.95 0.77 0.39 rg BT /F1 10.5 Tf 66.0 700.0 Td (Guía Maestra del Proyecto - Arquitectura, Progreso y Traspaso Técnico) Tj ET
+0.82 0.86 0.87 rg BT /F1 9.0 Tf 66.0 682.0 Td (Mundo 2.5D isométrico 1000 x 1000 m - Three.js + React + TypeScript + Tailwind CSS) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.2 Tf 48.0 640.0 Td (Documento de referencia y traspaso técnico para continuar el desarrollo de El Reparto 3D con) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.2 Tf 48.0 627.2 Td (Claude u otro asistente de programación.) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 608.4 m 564 608.4 l S
+0.13 0.24 0.26 rg 48 580.4 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 584.4 Td (1. De qué va el juego) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.2 Tf 48.0 560.4 Td (El Reparto 3D es un juego web/móvil 2.5D isométrico low-poly \(Three.js + React + TypeScript +) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.2 Tf 48.0 547.6 Td (Vite + Tailwind CSS\) de roleplay urbano, economía y supervivencia cotidiana tipo GTA + Los) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.2 Tf 48.0 534.8 Td (Sims ambientado en la Cuba contemporánea.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 516.0 Td (- Cámara: Ortográfica isométrica 2.5D \(OrthographicCamera\) con zoom ajustable \(+ / - o rueda) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 503.5 Td (  del ratón\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 491.0 Td (- Escala del mapa: Mundo abierto de 1000 x 1000 m \(x: -500..500, z: -500..500\), dividido en) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 478.5 Td (  14 distritos y 46 puntos de interés \(POIs\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 466.0 Td (- Estilo técnico: 100% WebGL/Three.js nativo sin Unity/Unreal/Godot, sin assets externos) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 453.5 Td (  \(texturas generadas en <canvas> y audio procedural con Web Audio API\). Optimizado para) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 441.0 Td (  dispositivos modestos \(4 GB RAM\) mediante InstancedMesh para el skyline exterior, faroles) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 428.5 Td (  y palmas.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 416.0 Td (- Idioma: Toda la interfaz y textos están en español cubano.) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 397.5 m 564 397.5 l S
+0.13 0.24 0.26 rg 48 369.5 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 373.5 Td (2. Stack y scripts \(package.json\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 349.5 Td (- Frontend: React 19, TypeScript 7, Vite 8, Tailwind CSS 4 \(@tailwindcss/vite\), Three.js) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 337.0 Td (  0.188, lucide-react.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 324.5 Td (- Dependencias adicionales instaladas: express, dotenv, @google/genai \(incluidas en el) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 312.0 Td (  template; actualmente la app funciona como SPA cliente con persistencia en localStorage\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 299.5 Td (- Scripts disponibles:) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 287.0 Td (- npm run dev -> vite --port=3000 --host=0.0.0.0) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 274.5 Td (- npm run build -> vite build) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 262.0 Td (- npm run lint -> tsc --noEmit) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 249.5 Td (- npm run preview -> vite preview) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 237.0 Td (- PWA: Configurado con /public/manifest.webmanifest y /public/icon.svg, enlazados en) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 224.5 Td (  /index.html.) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 206.0 m 564 206.0 l S
+0.13 0.24 0.26 rg 48 178.0 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 182.0 Td (3. Estructura completa del proyecto) Tj ET
+0.62 0.31 0.14 rg BT /F2 10.2 Tf 48.0 155.0 Td (Raíz y configuración) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 141.0 Td (- /index.html - Entrada HTML, metadatos y enlaces PWA.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 128.5 Td (- /metadata.json - Nombre \(El Reparto 3D\) y descripción.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 116.0 Td (- /package.json - Dependencias y scripts.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 103.5 Td (- /public/manifest.webmanifest y /public/icon.svg - Recursos PWA instalables.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 91.0 Td (- /src/main.tsx y /src/index.css - Bootstrap de React y estilos Tailwind \(@import) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 78.5 Td (  "tailwindcss";\).) Tj ET
+0.82 0.78 0.70 RG 0.5 w 48 38 m 564 38 l S
+0.42 0.40 0.36 rg BT /F1 8 Tf 48 26 Td (El Reparto 3D - Guía Técnica del Proyecto) Tj ET
+0.42 0.40 0.36 rg BT /F1 8 Tf 506 26 Td (Página 1 de 6) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 6346 >>
+stream
+0.13 0.24 0.26 rg 0 778 612 14 re f
+0.89 0.67 0.28 rg 0 774 612 4 re f
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 728.0 Td (- /src/App.tsx - Orquestador principal: escena Three.js, cámara 2.5D, colisiones, loop) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 715.5 Td (  principal, sigilo PNR, clima dinámico, tráfico, eventos diarios, atajos de teclado y) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 703.0 Td (  conexión con todos los modales y el HUD.) Tj ET
+0.62 0.31 0.14 rg BT /F2 10.2 Tf 48.0 681.5 Td (/src/core - Sistemas base) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 667.5 Td (- gameLoop.ts - Loop requestAnimationFrame con dt acotado y detección de WebGL por software) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 655.0 Td (  \(detectSoftwareGl\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 642.5 Td (- saveSystem.ts - Guardado atómico en localStorage \(.tmp -> parsea/valida -> respalda .bak ->) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 630.0 Td (  promueve a el_reparto_mvp_save.json\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 617.5 Td (- migrations.ts - Migraciones automáticas de guardado v1 -> v2 -> v3 -> v4 -> v5.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 605.0 Td (- audioEngine.ts - Audio procedural \(efectos de venta, abastecimiento, obra, error y clic\) +) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 592.5 Td (  radio cubana en vivo con 3 modos \(off, son con clave/maraca/tumbao, malecon chill\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 580.0 Td (- eventBus.ts - Bus de eventos desacoplado \(toast:show, save:updated, plot:upgraded,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 567.5 Td (  power:changed\).) Tj ET
+0.62 0.31 0.14 rg BT /F2 10.2 Tf 48.0 546.0 Td (/src/data - Datos, balance y catálogos) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 532.0 Td (- balance.ts - Constantes de tiempos de apagón \(45s ON / 35s OFF\), velocidades, radios de) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 519.5 Td (  interacción, parámetros NPC y colisiones base.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 507.0 Td (- defaultPlot.ts - Esquema TypeScript completo SaveData \(v1 a v5\) y estado inicial) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 494.5 Td (  \(DEFAULT_PLOT_V1\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 482.0 Td (- cubaProvinces.ts - Las 16 provincias de Cuba con perfiles asimétricos \(apagones, agua,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 469.5 Td (  renta, tasa CUP/USD\) y oficios.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 457.0 Td (- rpContent.ts - 6 facciones RP \(ciudadano, cuentapropista, policia, inspector, medico,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 444.5 Td (  influencer\), 5 trabajos estatales, 7 categorías de Revolico + anuncios iniciales, opciones) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 432.0 Td (  del editor de avatar y 4 paletas arquitectónicas \(habana, pinar, centro, oriente\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 419.5 Td (- worldMap.ts - Definición de los 14 distritos, 12 segmentos de avenidas, 46 POIs y) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 407.0 Td (  colisiones del núcleo.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 394.5 Td (- expansionContent.ts - Estado y catálogos de la expansión \(el_reparto_expansion_v1\):) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 382.0 Td (  vehículos, climas, libreta, boletines de radio, metas de clan, padrinos, subastas de) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 369.5 Td (  locales, mejoras de casa, 5 habilidades, 4 vecinos, 4 solares extra, averías del hogar,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 357.0 Td (  eventos del reparto y rutas de reparto en motorina.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 344.5 Td (- roadmapSeed.ts - Datos y utilidades de la Hoja de Ruta interna \(formatRoadmapMarkdown,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 332.0 Td (  ordenamiento y seed\).) Tj ET
+0.62 0.31 0.14 rg BT /F2 10.2 Tf 48.0 310.5 Td (/src/gameplay - Lógica de juego modular) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 296.5 Td (- vendorSystem.ts - Compra de stock, ventas en la carretilla, recarga en La Bodega y bono) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 284.0 Td (  +25% durante apagones con luz.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 271.5 Td (- npcSpawner.ts - Cola de vecinos compradores frente a la carretilla con burbujas) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 259.0 Td (  proyectadas en pantalla y barra de paciencia.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 246.5 Td (- buildSystem.ts - Construcción modular de tu solar en 3 fases \(Losa / Cimentación, Muros y) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 234.0 Td (  puerta, Placa y panel solar\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 221.5 Td (- lifeSystem.ts - Ciclo de días, cortes de agua, tanque, necesidades base \(Energía, Hambre,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 209.0 Td (  Agua, Ánimo\), licencia TCP, cambio CUP <-> USD y viaje interprovincial.) Tj ET
+0.62 0.31 0.14 rg BT /F2 10.2 Tf 48.0 187.5 Td (/src/world - Motor y construcción 3D) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 173.5 Td (- textures.ts - Generador procedural de texturas en <canvas> \(asfalto, aceras, etc.\) sin) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 161.0 Td (  archivos externos.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 148.5 Td (- barrioBuilder.ts - Bloque principal del reparto, jugador 3D personalizable, vehículos) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 136.0 Td (  manejables \(bicitaxi, motorina, almendron\), guagua pública, carretilla, La Bodega, EcoFlow) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 123.5 Td (  visible y paletas arquitectónicas por provincia.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 111.0 Td (- plotRenderer.ts - Render visual progresivo de las 3 fases del solar construible.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 98.5 Td (- blackoutController.ts - Ciclo dinámico Luz ON / Apagón, iluminación solar/nocturna,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 86.0 Td (  faroles/ventanas reactivas y batería de lámpara portátil.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 73.5 Td (- cityExpansion.ts - Carreteras de 1000 m, Malecón y mar Caribe, InstancedMesh del skyline) Tj ET
+0.82 0.78 0.70 RG 0.5 w 48 38 m 564 38 l S
+0.42 0.40 0.36 rg BT /F1 8 Tf 48 26 Td (El Reparto 3D - Guía Técnica del Proyecto) Tj ET
+0.42 0.40 0.36 rg BT /F1 8 Tf 506 26 Td (Página 2 de 6) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 6428 >>
+stream
+0.13 0.24 0.26 rg 0 778 612 14 re f
+0.89 0.67 0.28 rg 0 774 612 4 re f
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 728.0 Td (  exterior y palmas, patrulla y almendrón centrales, beacons de POIs, lluvia 3D dinámica e) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 715.5 Td (  integración con outerDistricts y barrioLife.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 703.0 Td (- outerDistricts.ts - 10 landmarks exteriores con carteles \(Piquera Miramar, Cupet) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 690.5 Td (  Autopista, Depósito Marianao, Vedado 23 y L, Piquera Alamar, Casa Mayelín, Agro) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 678.0 Td (  Guanabacoa, Puerto Este, Faro La Puntilla, Costa Este\), faroles de autopista conectados al) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 665.5 Td (  apagón, 11 vehículos de tráfico y 2 patrullas PNR de autopista con anillos de detección.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 653.0 Td (- barrioLife.ts - Lugares icónicos de Cuba \(Coppelia, ETECSA Wi-Fi, Barbería, Policlínico,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 640.5 Td (  Escuela, Ponchera, Panadería, Dominó, Guarapo, Cancha, Tienda MLC, Fábrica de Tabaco,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 628.0 Td (  Camión de Mercancía, 4 Solares en venta\), Playa del Este \(arena, olas animadas,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 615.5 Td (  sombrillas, ranchón, muelle de pesca y bote\), mobiliario urbano \(paradas, tanques) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 603.0 Td (  elevados, contenedores, banderitas\), colas visibles, 12 vecinos caminando y 3 perros) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 590.5 Td (  callejeros.) Tj ET
+0.62 0.31 0.14 rg BT /F2 10.2 Tf 48.0 569.0 Td (/src/ui - Interfaz y modales \(17 componentes\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 555.0 Td (- TitleScreen.tsx - Pantalla inicial.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 542.5 Td (- Hud.tsx - HUD principal \(CUP/USD/Stock/Ventas, necesidades, provincia/día, alertas) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 530.0 Td (  PNR/Reconociendo/Calabozo/Cadena de atracos/Entrega activa, energía/batería, joystick) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 517.5 Td (  táctil, botón contextual, radar y accesos rápidos\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 505.0 Td (- Joystick.tsx - Joystick virtual táctil para móvil.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 492.5 Td (- Minimap.tsx - Radar compacto y mapa expandible 1000 x 1000 con viaje rápido \(botella\) a) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 480.0 Td (  cualquier POI.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 467.5 Td (- BuildModal.tsx \(B\) - Construcción F1-F3, electrodomésticos/mejoras de casa y acceso) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 455.0 Td (  directo al interior.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 442.5 Td (- CubaMapModal.tsx \(M\) - Mapa SVG interactivo de las 16 provincias de Cuba.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 430.0 Td (- LifeModal.tsx \(V\) - Pestañas: Sims \(8 necesidades\), Habilidades \(5 skills, amistad con) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 417.5 Td (  vecinos + regalos, evento del reparto, entregas en motorina\), Oficios, Solares) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 405.0 Td (  \(compra/alquiler/cobro de rentas\) y Cambio \(licencia TCP y CUP<->USD\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 392.5 Td (- JobsFactionsModal.tsx \(J\) - Selección de las 6 facciones RP, 5 trabajos estatales, clips) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 380.0 Td (  de influencer y cocinar con carbón.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 367.5 Td (- RevolicoModal.tsx \(R\) - Mercado local \(comprar EcoFlow, kit solar, carbón, combustible,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 355.0 Td (  agua, combos, cemento\) y publicar/borrar anuncios propios.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 342.5 Td (- CharacterEditorModal.tsx \(C\) - Editor 3D en vivo \(nombre, piel, guayabera/camisa,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 330.0 Td (  pantalón, sombrero/gorra\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 317.5 Td (- TransportWeatherModal.tsx \(T\) - Piqueras, compra/cambio de vehículo \(pie, bicitaxi,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 305.0 Td (  motorina, almendron\), clima dinámico y preparación ciclónica \(reforzar techo, llenar) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 292.5 Td (  bidones\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 280.0 Td (- LibretaModal.tsx \(K\) - Turno/cola en La Bodega, cupos diarios subvencionados y reventa.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 267.5 Td (- CommunityModal.tsx \(N\) - Boletines de Radio \(modifican precios/tasa USD\) + selector de) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 255.0 Td (  emisora en vivo, Clanes de barrio \(metas vecinales\), Padrinos \(cosméticos con CUP del) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 242.5 Td (  juego\) y Subastas de locales.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 230.0 Td (- InteriorModal.tsx \(I o visitar amigo\) - Interior de tu casa y de Yosvani, Dayana, Reinier) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 217.5 Td (  y Mayelín: dormir, cocinar \(fogón o carbón\), agua fría, TV/música, cargar equipo,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 205.0 Td (  ducharse, enconcharse \(enfriar búsqueda PNR\), reparar averías del hogar y caleta segura) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 192.5 Td (  \(dinero inmune a fianzas\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 180.0 Td (- PlaceActionModal.tsx \(E en servicios/solares\) - Menú interactivo contextual para los 12) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 167.5 Td (  lugares icónicos cubanos y los 4 solares en venta.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 155.0 Td (- RoadmapModal.tsx \(H\) - Hoja de ruta interactiva \(agregar, priorizar, cambiar estado,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 142.5 Td (  borrar, exportar Markdown\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 130.0 Td (- DebugPanel.tsx - Herramientas de prueba \(forzar apagón, batería, +500 CUP, simular JSON) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 117.5 Td (  corrupto, simular migración v1, reiniciar\).) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 99.0 m 564 99.0 l S
+0.82 0.78 0.70 RG 0.5 w 48 38 m 564 38 l S
+0.42 0.40 0.36 rg BT /F1 8 Tf 48 26 Td (El Reparto 3D - Guía Técnica del Proyecto) Tj ET
+0.42 0.40 0.36 rg BT /F1 8 Tf 506 26 Td (Página 3 de 6) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 5576 >>
+stream
+0.13 0.24 0.26 rg 0 778 612 14 re f
+0.89 0.67 0.28 rg 0 774 612 4 re f
+0.13 0.24 0.26 rg 48 718.0 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 722.0 Td (4. Controles y atajos de teclado) Tj ET
+0.92 0.90 0.85 rg 48 695.0 516 14 re f
+0.13 0.22 0.25 rg BT /F2 8.5 Tf 54.0 698.0 Td (Tecla) Tj ET
+0.13 0.22 0.25 rg BT /F2 8.5 Tf 183.0 698.0 Td (Acción) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 685.0 Td (WASD / Flechas / Joystick) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 685.0 Td (Moverse \(alineado a la cámara isométrica\)) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 672.0 Td (E / Espacio) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 672.0 Td (Acción contextual \(vender, abastecer, construir, entrar, robar, patrullar\)) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 659.0 Td (L) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 659.0 Td (Encender/apagar lámpara portátil) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 646.0 Td (B) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 646.0 Td (Construir Solar y mejoras de casa) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 633.0 Td (M) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 633.0 Td (Mapa de las 16 provincias de Cuba) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 620.0 Td (V) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 620.0 Td (Vida Sims, habilidades, vecinos, eventos, entregas, oficios, solares y) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 609.0 Td (cambio) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 596.0 Td (R) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 596.0 Td (Revolico) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 583.0 Td (J) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 583.0 Td (Empleos estatales y facciones RP) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 570.0 Td (C) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 570.0 Td (Editor de personaje 3D) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 557.0 Td (T) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 557.0 Td (Piqueras, vehículos y clima) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 544.0 Td (K) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 544.0 Td (Libreta y cola en bodega) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 531.0 Td (N) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 531.0 Td (Radio en vivo, clanes, padrinos y subastas) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 518.0 Td (I) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 518.0 Td (Entrar al interior de tu casa) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 505.0 Td (H) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 505.0 Td (Hoja de Ruta) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 492.0 Td (+ / - / Rueda) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 492.0 Td (Zoom de cámara 2.5D) Tj ET
+0.55 0.29 0.14 rg BT /F2 8.2 Tf 54.0 479.0 Td (Esc) Tj ET
+0.16 0.16 0.16 rg BT /F1 8.2 Tf 183.0 479.0 Td (Cerrar modal abierto o pausar) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 460.0 m 564 460.0 l S
+0.13 0.24 0.26 rg 48 432.0 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 436.0 Td (5. Persistencia de datos \(dos claves en localStorage\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 412.0 Td (1. el_reparto_mvp_save.json \(escritura atómica con .tmp y respaldo .bak, esquema v5\):) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 399.5 Td (- Jugador \(money_cup, total_sales, reputation\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 387.0 Td (- Energía \(is_blackout, cycle_elapsed_sec, lamp_battery, lamp_max_battery\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 374.5 Td (- Carretilla \(stock, max_stock, unit_cost, unit_price, blackout_price_bonus\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 362.0 Td (- Solar construible \(current_phase, phases\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 349.5 Td (- Ajustes y stats \(muted, lamp_enabled, blackout_sales, blackouts_survived\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 337.0 Td (- life: día, provincia, rol, licencia TCP, conducta, saldo USD, corte de agua, tanque, 4) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 324.5 Td (  necesidades base y multas.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 312.0 Td (- rp: nombre, facción, vivienda, avatar 3D, gasolina, EcoFlow, kit solar, carbón, seguidores) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 299.5 Td (  y anuncios propios.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 287.0 Td (- roadmap: lista de tareas/ideas editables.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 268.5 Td (2. el_reparto_expansion_v1:) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 256.0 Td (- Vehículo activo/comprados, clima actual, techo reforzado, bidones para ciclón.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 243.5 Td (- Índice de boletín y emisora de radio en vivo, stashCup \(caleta segura\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 231.0 Td (- Libreta diaria, clan/aportes, padrinos, pujas/locales subastados, mejoras de casa.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 218.5 Td (- extraNeeds \(hygiene, social, fun, health\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 206.0 Td (- skills \(cocina, mecanica, carisma, electricidad, calle, XP 0..1000\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 193.5 Td (- relationships \(yosvani, dayana, reinier, mayelin, 0..100\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 181.0 Td (- ownedPlots, rentedPlots, lastRentDay, homeFault, activeEventIndex, lastEventDay,) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 168.5 Td (  activeDeliveryId, fishCaught.) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 150.0 m 564 150.0 l S
+0.82 0.78 0.70 RG 0.5 w 48 38 m 564 38 l S
+0.42 0.40 0.36 rg BT /F1 8 Tf 48 26 Td (El Reparto 3D - Guía Técnica del Proyecto) Tj ET
+0.42 0.40 0.36 rg BT /F1 8 Tf 506 26 Td (Página 4 de 6) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 6256 >>
+stream
+0.13 0.24 0.26 rg 0 778 612 14 re f
+0.89 0.67 0.28 rg 0 774 612 4 re f
+0.13 0.24 0.26 rg 48 718.0 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 722.0 Td (6. Lo que YA está hecho) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 698.0 Td ([HECHO] Mundo 3D/2.5D ortográfico de 1000 x 1000 m con 14 distritos y 46 POIs.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 686.0 Td ([HECHO] Ciclo de apagones, faroles reactivos, lámpara portátil y bono +25% en ventas.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 674.0 Td ([HECHO] Carretilla de café/pan con cola de vecinos y burbujas de paciencia.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 662.0 Td ([HECHO] Construcción modular del solar en 3 fases + 4 mejoras de casa + 4 solares extra) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 650.0 Td (comprables/alquilables.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 638.0 Td ([HECHO] 16 provincias de Cuba con 4 paletas arquitectónicas y mapa SVG.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 626.0 Td ([HECHO] 6 facciones RP, 5 trabajos estatales, Revolico local, editor 3D de personaje e) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 614.0 Td (influencer.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 602.0 Td ([HECHO] Piqueras + 4 vehículos con modelos 3D \(pie, bicitaxi, motorina, almendron\).) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 590.0 Td ([HECHO] Clima dinámico \(soleado, nublado, lluvia, ciclon\) con lluvia 3D que reduce visión de) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 578.0 Td (la PNR.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 566.0 Td ([HECHO] Robos/atracos libres con sigilo real \(Prófugo · sin ID vs Circulado, barra) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 554.0 Td (Reconociendo %, calabozo y atracos en cadena hasta x5 / doble botín en 90 s\).) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 542.0 Td ([HECHO] Patrullas PNR \(1 central + 2 en autopista\), tráfico exterior y 10 landmarks) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 530.0 Td (exteriores con carteles y colisiones.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 518.0 Td ([HECHO] Libreta de abastecimiento y cola en La Bodega.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 506.0 Td ([HECHO] Radio procedural en vivo \(Son del Reparto, Malecón Chill, silencio\), boletines) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 494.0 Td (económicos, clanes, padrinos \(solo CUP\) y subastas de locales.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 482.0 Td ([HECHO] Interiores visitables \(tu casa + 4 amigos\) con caleta segura protegida de fianzas,) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 470.0 Td (ducha y averías reparables.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 458.0 Td ([HECHO] 12 lugares icónicos cubanos interactivos \(Coppelia, ETECSA Wi-Fi, Barbería,) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 446.0 Td (Policlínico, Escuela, Ponchera, Panadería, Dominó, Guarapo, Cancha, Playa del Este, Muelle) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 434.0 Td (de Pesca\) + 3 nuevos puntos de golpe \(Tienda MLC, Fábrica de Tabaco, Camión de Mercancía\).) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 422.0 Td ([HECHO] Vida Sims ampliada: 8 necesidades, 5 habilidades con nivel y perks reales,) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 410.0 Td (relaciones con 4 vecinos, eventos diarios del barrio y repartos en motorina.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 398.0 Td ([HECHO] Playa del Este con arena, olas animadas, sombrillas, ranchón, muelle y bote;) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 386.0 Td (mobiliario urbano, colas visibles, 12 vecinos caminando y 3 perros callejeros.) Tj ET
+0.12 0.38 0.26 rg BT /F1 8.8 Tf 58.0 374.0 Td ([HECHO] Audio procedural, guardado atómico con migraciones v1->v5, Hoja de Ruta editable y) Tj ET
+0.18 0.18 0.18 rg BT /F1 8.8 Tf 66.0 362.0 Td (manifest PWA.) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 344.0 m 564 344.0 l S
+0.13 0.24 0.26 rg 48 316.0 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 320.0 Td (7. Lo que FALTA \(pendientes y próximos pasos\)) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 296.0 Td (1. Multijugador real con Firebase \(único ítem en_progreso en la hoja de ruta\):) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 283.5 Td (- Firebase Auth \(Google / anónimo\) + Firestore \(players/{uid}, chat por provincia con) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 271.0 Td (  limit\(\), Revolico global en vivo, facciones operadas por jugadores reales y visitas reales) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 258.5 Td (  a casas de amigos\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 246.0 Td (- Regla crítica: NO escribir en Firestore por fotograma; sincronizar posición/estado a baja) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 233.5 Td (  frecuencia o por eventos/acciones.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 221.0 Td (- Sincronizar el_reparto_mvp_save.json y el_reparto_expansion_v1 en la nube al iniciar) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 208.5 Td (  sesión.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 190.0 Td (2. Mejoras recomendadas a futuro \(opcionales\):) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 177.5 Td (- Service Worker real para caché offline completo de la PWA y pruebas en móvil real de 4 GB) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 165.0 Td (  RAM.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 152.5 Td (- Construcción 3D visible sobre los 4 solares extra comprados \(casa/placa/cartel "EN) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 140.0 Td (  ALQUILER"\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 127.5 Td (- Ampliar personalización visual del avatar 3D \(peinados, mochilas, ropa típica, efecto) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 115.0 Td (  visual del corte de barbería\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 102.5 Td (- Inventario real de objetos \(pescado, carbón, medicinas, paquetes de entrega, anuncios de) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 90.0 Td (  Revolico\) y comercio directo entre jugadores.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 77.5 Td (- Minijuegos cortos interactivos \(dominó, pesca con barra de tiempo, reparar cortocircuito\).) Tj ET
+0.82 0.78 0.70 RG 0.5 w 48 38 m 564 38 l S
+0.42 0.40 0.36 rg BT /F1 8 Tf 48 26 Td (El Reparto 3D - Guía Técnica del Proyecto) Tj ET
+0.42 0.40 0.36 rg BT /F1 8 Tf 506 26 Td (Página 5 de 6) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 3111 >>
+stream
+0.13 0.24 0.26 rg 0 778 612 14 re f
+0.89 0.67 0.28 rg 0 774 612 4 re f
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 728.0 Td (- Ciclo día/noche astronómico independiente del apagón y faros reales en vehículos.) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 709.5 m 564 709.5 l S
+0.13 0.24 0.26 rg 48 681.5 4 17 re f
+0.13 0.22 0.25 rg BT /F2 12.5 Tf 59.0 685.5 Td (8. Reglas técnicas obligatorias para continuar con Claude) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 661.5 Td (1. No usar backdrop-filter encima del canvas WebGL \(usar fondos rgba\(...\) o colores sólidos) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 649.0 Td (  en los modales\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 636.5 Td (2. No romper el guardado v5 \(el_reparto_mvp_save.json\) ni el_reparto_expansion_v1; agregar) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 624.0 Td (  siempre campos opcionales con valores por defecto en loadExpansionState o una nueva) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 611.5 Td (  migración v5 -> v6.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 599.0 Td (3. No usar window.alert, window.confirm ni window.open; usar siempre showToast o) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 586.5 Td (  eventBus.emit\('toast:show', ...\).) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 574.0 Td (4. Cuidar el rendimiento: usar InstancedMesh para objetos repetidos en el mapa de 1000 x 1000) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 561.5 Td (  m y mantener dispose\(\) limpio al desmontar.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 549.0 Td (5. No renombrar la app \(El Reparto 3D\) ni agregar librerías pesadas o assets externos) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 536.5 Td (  dependientes de CDN.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 524.0 Td (6. Verificar siempre con npm run lint \(tsc --noEmit\) y npm run build tras cada cambio.) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 511.5 Td (7. Refactor gradual de src/App.tsx: conviene extraer placeActions.ts y heistSystem.ts a) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 499.0 Td (  /src/gameplay/ antes de integrar Firebase para mantener el código modular y fácil de) Tj ET
+0.15 0.15 0.15 rg BT /F1 9.0 Tf 56.0 486.5 Td (  mantener.) Tj ET
+0.82 0.78 0.70 RG 0.6 w 48 468.0 m 564 468.0 l S
+0.15 0.15 0.15 rg BT /F1 9.2 Tf 48.0 450.0 Td (Prompt rápido sugerido para iniciar con Claude:) Tj ET
+0.95 0.93 0.88 rg 48 389.2 516 58.0 re f
+0.89 0.67 0.28 rg 48 389.2 3 58.0 re f
+0.18 0.16 0.13 rg BT /F1 8.8 Tf 58.0 433.2 Td (Lee GUIA_PROYECTO_EL_REPARTO_3D.md completo antes de tocar código. Respeta todas las) Tj ET
+0.18 0.16 0.13 rg BT /F1 8.8 Tf 58.0 421.2 Td (reglas de la sección 8 \(sin backdrop-filter, sin romper guardado v5, sin alert/confirm,) Tj ET
+0.18 0.16 0.13 rg BT /F1 8.8 Tf 58.0 409.2 Td (InstancedMesh, y verificar con npm run lint && npm run build\). Ahora quiero avanzar con:) Tj ET
+0.18 0.16 0.13 rg BT /F1 8.8 Tf 58.0 397.2 Td ([escribe aquí la tarea].) Tj ET
+0.82 0.78 0.70 RG 0.5 w 48 38 m 564 38 l S
+0.42 0.40 0.36 rg BT /F1 8 Tf 48 26 Td (El Reparto 3D - Guía Técnica del Proyecto) Tj ET
+0.42 0.40 0.36 rg BT /F1 8 Tf 506 26 Td (Página 6 de 6) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000304 00000 n 
+0000005151 00000 n 
+0000005287 00000 n 
+0000011685 00000 n 
+0000011821 00000 n 
+0000018301 00000 n 
+0000018437 00000 n 
+0000024066 00000 n 
+0000024204 00000 n 
+0000030513 00000 n 
+0000030651 00000 n 
+0000033815 00000 n 
+0000033953 00000 n 
+trailer
+<< /Size 17 /Root 16 0 R >>
+startxref
+34003
+%%EOF

@@ -1,0 +1,6 @@
+{
+  "name": "El Reparto 3D",
+  "description": "Juego 3D low-poly de roleplay y supervivencia económica ambientado en un barrio cubano contemporáneo, con ciclo de apagón, carretilla de café y construcción modular en 3 fases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
